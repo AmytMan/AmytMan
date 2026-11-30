@@ -1,4 +1,4 @@
-# Hi 👋, I'm Amit Mandal
+# Hi 👋, I'm Amit Chand Mandal
 
 ### 💻 Full Stack Developer | Nepal 🇳🇵
 
